@@ -1,4 +1,4 @@
-1. Installation
+1. [Installation](https://github.com/huntie/laravel-simple-jsonapi/wiki/Installation)
 1. Configuration
 1. Basic usage
 1. Fetching and updating relationships
