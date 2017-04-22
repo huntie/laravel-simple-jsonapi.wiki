@@ -2,7 +2,7 @@ There are a number of contexts where you may return error responses as formatted
 
 ## Form validation
 
-Creating a [Form Request validation class](https://laravel.com/docs/5.4/validation#form-request-validation) that extends `JsonApiRequest` will format any validation errors appropriately when a validation error occurs.
+Creating a [Form Request validation class](https://laravel.com/docs/5.4/validation#form-request-validation) that extends `JsonApiRequest` will format any validation errors appropriately upon a validation error occurring.
 
 ```php
 <?php
@@ -15,20 +15,16 @@ class UpdateUserRequest extends UpdateResourceRequest
 {
     /**
      * Determine if the user is authorized to make this request.
-     *
-     * @return bool
      */
-    public function authorize()
+    public function authorize(): bool
     {
         return $this->user()->can('update', $this->route('user'));
     }
 
     /**
      * Get the validation rules that apply to the request.
-     *
-     * @return array
      */
-    public function rules()
+    public function rules(): array
     {
         return [
             'data.type' => 'required|in:users',
