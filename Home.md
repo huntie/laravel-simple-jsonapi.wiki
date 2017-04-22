@@ -3,7 +3,9 @@ This library provides an implementation of the [JSON API](http://jsonapi.org/) s
 > **Documentation relates to the unreleased 1.0.0 version only**
 
 1. Installation
-2. Configuration
-3. Resource options
-4. Error handling and responses
-5. Model serializers
+1. Configuration
+1. Basic usage
+1. Fetching and updating relationships
+1. Error handling and responses
+1. Resource options
+1. Model serializers
