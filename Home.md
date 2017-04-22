@@ -2,7 +2,7 @@ This library provides an implementation of the [JSON API](http://jsonapi.org/) s
 
 > **Documentation relates to the unreleased 1.0.0 version only**
 
-1. Installation
+1. [Installation](https://github.com/huntie/laravel-simple-jsonapi/wiki/Installation)
 1. Configuration
 1. Basic usage
 1. Fetching and updating relationships
