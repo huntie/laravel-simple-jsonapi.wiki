@@ -1,6 +1,6 @@
 This library provides an implementation of the [JSON API](http://jsonapi.org/) specification for Laravel, allowing developers to add fully-functional JSON API endpoints to their project with minimal configuration.
 
-> **Documentation relates to the unreleased 1.0.0 version only**
+> **Documentation relates to the 1.0.0 branch only, currently in development**
 
 1. [Installation](https://github.com/huntie/laravel-simple-jsonapi/wiki/Installation)
 1. Configuration
