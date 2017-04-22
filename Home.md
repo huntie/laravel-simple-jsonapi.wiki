@@ -1,4 +1,4 @@
-This library provides an implementation of the [JSON API](http://jsonapi.org/) specification for Laravel, allowing developers to add fully-functional JSON API endpoints to their project with minimal configuration.
+This library provides a full implementation of the [JSON API](http://jsonapi.org/) specification for Laravel, allowing developers to add fully-functional JSON API endpoints to their project with minimal configuration.
 
 > **Documentation relates to the 1.0.0 branch only, currently in development**
 
