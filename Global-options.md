@@ -1,5 +1,3 @@
-### Global options
-
 Package options can be configured in `config/jsonapi.php`.
 
 #### `model_namespace` (string)
