@@ -23,6 +23,6 @@ All future changes made to the current major release will maintain compatibility
 
         $ php artisan vendor:publish
 
-    You may wish to only publish files from this package by adding `‑‑provider="Huntie\JsonApi\JsonApiServiceProvider"`.
+    You may wish to only publish files from this package by adding `--provider="Huntie\JsonApi\JsonApiServiceProvider"`.
 
 [Configuration →](./Configuration)
