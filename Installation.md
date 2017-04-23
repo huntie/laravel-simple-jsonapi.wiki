@@ -25,4 +25,4 @@ All future changes made to the current major release will maintain compatibility
 
     You may wish to only publish files from this package by adding `--provider="Huntie\JsonApi\JsonApiServiceProvider"`.
 
-[Configuration →](./Configuration)
+[Basic usage →](./Basic-usage)
