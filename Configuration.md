@@ -18,4 +18,6 @@ Set whether index and show endpoints for resources should support including rela
 
 Set the pagination strategy used when returning resource collections. Supported values are `'page-based'` (default) and `'offset-based'`.
 
+***
+
 ← [Installation](./Installation) | [Basic usage →](./Basic-usage)
