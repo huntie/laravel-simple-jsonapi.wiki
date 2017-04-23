@@ -1,6 +1,6 @@
 ### Package options
 
-The package provides a number of global options to configure overall behaviour. These can be set in `config/jsonapi.php` and will be referenced globally under the `jsonapi` prefix.
+The package provides a number of global options that you may wish to configure. These can be set in `config/jsonapi.php` and will be referenced globally under the `jsonapi` prefix.
 
 #### `model_namespace` (string)
 
