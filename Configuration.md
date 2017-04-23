@@ -17,3 +17,5 @@ Set whether index and show endpoints for resources should support including rela
 #### `pagination_method` (string)
 
 Set the pagination strategy used when returning resource collections. Supported values are `'page-based'` (default) and `'offset-based'`.
+
+[Basic usage →](./Basic-usage)
