@@ -1,5 +1,5 @@
 ## Define routes
 
-## Extend controller
+## Create resource controller
 
 ## Customise behaviour
