@@ -19,10 +19,4 @@ All future changes made to the current major release will maintain compatibility
     Huntie\JsonApi\JsonApiServiceProvider::class
     ```
 
-3.  Optionally, run the following Artisan command to publish a local configuration file at `config/jsonapi.php`.
-
-        $ php artisan vendor:publish
-
-    You may wish to only publish files from this package by adding `--provider="Huntie\JsonApi\JsonApiServiceProvider"`.
-
-[Basic usage →](./Basic-usage)
+[Configuration →](./Configuration)
