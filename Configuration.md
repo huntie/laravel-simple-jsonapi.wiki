@@ -4,7 +4,7 @@ Package options can be configured in `config/jsonapi.php`.
 
 #### `model_namespace` (string)
 
-The full namespace containing the application's models. Used when inferring the primary resource model in `JsonApiController`, which can also be set manually through the `$model` property. Defaults to the application namespace.
+The full namespace containing the application's models. Used when inferring the primary resource model in `JsonApiController`, which can also be set manually through the `$model` property. Defaults to the application namespace, but you may wish to specify something like `App\Models`.
 
 #### `include_version` (bool)
 
