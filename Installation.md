@@ -16,11 +16,11 @@ All future changes made to the current major release will maintain compatibility
 2.  Add a reference to `JsonApiServiceProvider` under the `providers` array in `config/app.php`.
 
     ```php
-    Huntie\JsonApi\JsonApiServiceProvider::class
+    Huntie\JsonApi\Providers\JsonApiServiceProvider::class
     ```
 
 3.  Optionally, run the following Artisan command to publish a local configuration file at `config/jsonapi.php`.
 
-        $ php artisan vendor:publish --provider="Huntie\JsonApi\JsonApiServiceProvider"
+        $ php artisan vendor:publish --provider="Huntie\JsonApi\Providers\JsonApiServiceProvider"
 
 [Configuration →](./Configuration)
