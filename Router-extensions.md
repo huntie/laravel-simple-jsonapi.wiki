@@ -1,4 +1,4 @@
-**laravel-simple-jsonapi** provides an optional extended `Router` which makes it easier to register JSON API resource routes within your application.
+**laravel-simple-jsonapi** provides an optional extended router which makes it easier to register JSON API resource routes within your application.
 
 ### Features
 
