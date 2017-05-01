@@ -43,4 +43,4 @@ Route::jsonApiResource('users', 'UserController', [
     ```
 
     > #### What this does
-    > The new provider sets up an instance of the the package `Router` to be provided by the service container everywhere in your main application code. However, in the base `Kernel` class only, the default router is hardcoded. The `KernelRoutingExtensions` trait overrides the `dispatchToRouter` method to ensure the package version is used.
+    > The new provider sets up an instance of the the package `Router` to be provided by the service container everywhere in your main application code. However, in the base `Kernel` class only, the default router is hardcoded. The `KernelRouterAssociation` trait overrides the `dispatchToRouter` method to ensure the package version is used.
