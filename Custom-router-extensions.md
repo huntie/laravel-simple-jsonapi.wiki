@@ -8,18 +8,21 @@ The extended router is identical to the base Laravel router, but adds two new sp
 
 ```php
 /*
- * Actions for user records.
+ * Actions for post records.
  */
-Route::jsonApiResource('users', 'UserController', [
-    'only' => ['index', 'show'],
+Route::jsonApiResource('posts', 'PostController', [
+    'except' => ['destroy'],
     'relationships' => [
-        'posts',
+        'author',
         'comments' => ['show', 'update'],
     ],
 ]);
 ```
 
-// Annotated route resource definition example
+This has several advantages over `Route::resource()`:
+
+- The default resource actions generated no longer include `create` and `edit` endpoints, which were not by default appropriate for APIs. This means that you can likely omit defining `'only'` in several cases where you may have before.
+- The route parameter identifier will default to `camelCase` naming for implicitly bound models.
 
 ### Enable
 
