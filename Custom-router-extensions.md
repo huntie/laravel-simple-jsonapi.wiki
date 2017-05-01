@@ -2,7 +2,7 @@ The package provides an optional extended `Router` which makes it easier to regi
 
 ### Features
 
-The extended router does nothing different to the base Laravel router except adding two new specialised helpers for registering resource routes.
+The extended router is identical to the base Laravel router, but adds two new specialised helpers for registering resource routes.
 
 ```php
 /*
