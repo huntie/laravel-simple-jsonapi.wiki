@@ -1,0 +1,29 @@
+The package provides an optional extended `Router` which makes it easier to register JSON API resource routes within your application.
+
+### Features
+
+// Annotated route resource definition example
+
+### Enable
+
+1.  Add a reference to `RoutingServiceProvider` under the `providers` array in `config/app.php`.
+
+    ```php
+    Huntie\JsonApi\Providers\RoutingServiceProvider::class
+    ```
+
+2.  Include `Huntie\JsonApi\Routing\KernelRoutingExtensions` in your application's Kernel, found at `app/Http/Kernel.php`.
+
+    ```php
+    namespace Justin\Http;
+
+    use Illuminate\Foundation\Http\Kernel as HttpKernel;
+    use Huntie\JsonApi\Routing\KernelRoutingExtensions;
+
+    class Kernel extends HttpKernel
+    {
+        use KernelRoutingExtensions;
+    ```
+
+    > #### What this does
+    > The new provider sets up an instance of the the package `Router` to be provided by the service container everywhere in your main application code. However, in the base `Kernel` class only the default router is hardcoded. The trait overrides the `dispatchToRouter` method to ensure the package version is used.
