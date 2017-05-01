@@ -6,4 +6,5 @@
 1. [Error handling and responses](https://github.com/huntie/laravel-simple-jsonapi/wiki/Error-handling-and-responses)
 1. Resource options
 1. Model serializers
+1. Custom router extensions
 1. Test helpers
