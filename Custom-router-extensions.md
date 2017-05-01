@@ -2,7 +2,7 @@ The package provides an optional extended `Router` which makes it easier to regi
 
 ### Features
 
-The extended router is identical to the base Laravel router, but adds two new specialised helpers: `jsonApiResource()` and `jsonApiResources()`.
+The extended router is identical to the base Laravel router, but adds two new specialised helper methods: `jsonApiResource()` and `jsonApiResources()`.
 
 `routes/api.php`
 
