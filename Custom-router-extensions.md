@@ -4,7 +4,9 @@ The package provides an optional extended `Router` which makes it easier to regi
 
 The extended router is identical to the base Laravel router, but adds two new specialised helpers: `jsonApiResource()` and `jsonApiResources()`.
 
-#### routes/api.php
+#### Example
+
+`routes/api.php`
 
 ```php
 /*
@@ -19,7 +21,7 @@ Route::jsonApiResource('posts', 'PostController', [
 ]);
 ```
 
-This has several advantages over `Route::resource()`:
+This route definition provides several advantages over `Route::resource()`:
 
 - The default resource actions generated no longer include `create` and `edit` endpoints, which were not by default appropriate for APIs. This means that you can likely omit defining `'only'` in several cases where you may have before.
 - Resource relationship endpoints can be very easily defined. The single named relation entry above will create a `GET` endpoint at `/posts/relationships/author`, whereas `/posts/relationships/comments` will match `POST`/`PATCH` as well. Previously, it was possible only to define these endpoints separately.
