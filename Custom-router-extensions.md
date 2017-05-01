@@ -29,17 +29,17 @@ Route::jsonApiResource('users', 'UserController', [
     Huntie\JsonApi\Providers\RoutingServiceProvider::class
     ```
 
-2.  Include `Huntie\JsonApi\Routing\KernelRoutingExtensions` in your application's Kernel, found at `app/Http/Kernel.php`.
+2.  Include `Huntie\JsonApi\Routing\KernelRouterAssociation` in your application's Kernel, found at `app/Http/Kernel.php`.
 
     ```php
     namespace Justin\Http;
 
     use Illuminate\Foundation\Http\Kernel as HttpKernel;
-    use Huntie\JsonApi\Routing\KernelRoutingExtensions;
+    use Huntie\JsonApi\Routing\KernelRouterAssociation;
 
     class Kernel extends HttpKernel
     {
-        use KernelRoutingExtensions;
+        use KernelRouterAssociation;
     ```
 
     > #### What this does
