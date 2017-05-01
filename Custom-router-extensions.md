@@ -4,6 +4,8 @@ The package provides an optional extended `Router` which makes it easier to regi
 
 The extended router is identical to the base Laravel router, but adds two new specialised helpers for registering JSON API resource routes.
 
+#### routes.php
+
 ```php
 /*
  * Actions for user records.
