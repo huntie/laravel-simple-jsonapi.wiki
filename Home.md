@@ -10,5 +10,5 @@ This library provides a full implementation of the [JSON API](http://jsonapi.org
 1. [Error handling and responses](https://github.com/huntie/laravel-simple-jsonapi/wiki/Error-handling-and-responses)
 1. Resource options
 1. Model serializers
-1. Custom router extensions
+1. [Router extensions](https://github.com/huntie/laravel-simple-jsonapi/wiki/Router-extensions)
 1. Test helpers
