@@ -32,7 +32,7 @@ Route::jsonApiResource('users', 'UserController', [
 2.  Include `Huntie\JsonApi\Routing\KernelRouterAssociation` in your application's Kernel, found at `app/Http/Kernel.php`.
 
     ```php
-    namespace Justin\Http;
+    namespace App\Http;
 
     use Illuminate\Foundation\Http\Kernel as HttpKernel;
     use Huntie\JsonApi\Routing\KernelRouterAssociation;
