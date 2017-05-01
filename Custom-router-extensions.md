@@ -23,7 +23,7 @@ Route::jsonApiResource('users', 'UserController', [
 
 ### Enable
 
-1.  Add a reference to `RoutingServiceProvider` under the `providers` array in `config/app.php`.
+1.  Add a reference to `RoutingServiceProvider` under the `providers` array in `config/app.php` before your application providers.
 
     ```php
     Huntie\JsonApi\Providers\RoutingServiceProvider::class
