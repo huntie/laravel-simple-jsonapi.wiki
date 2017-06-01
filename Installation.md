@@ -9,18 +9,22 @@ All future changes made to the current major release will maintain compatibility
 
 ### Install
 
-1.  Include the latest release in your project using [Composer](https://getcomposer.org/).
+Include the latest release in your project using [Composer](https://getcomposer.org/).
 
-        $ composer require huntie/laravel-simple-jsonapi
+    $ composer require huntie/laravel-simple-jsonapi
 
-2.  Add a reference to `JsonApiServiceProvider` under the `providers` array in `config/app.php`.
+#### Laravel 5.4 only
 
-    ```php
-    Huntie\JsonApi\Providers\JsonApiServiceProvider::class
-    ```
+Add a reference to `JsonApiServiceProvider` under the `providers` array in `config/app.php`. This is discovered automatically in Laravel 5.5 and above.
 
-3.  Optionally, run the following Artisan command to publish a local configuration file at `config/jsonapi.php`.
+```php
+Huntie\JsonApi\Providers\JsonApiServiceProvider::class
+```
 
-        $ php artisan vendor:publish --provider="Huntie\JsonApi\Providers\JsonApiServiceProvider"
+#### Configuration file
+
+Optionally, run the following Artisan command to publish a local configuration file at `config/jsonapi.php`.
+
+    $ php artisan vendor:publish --provider="Huntie\JsonApi\Providers\JsonApiServiceProvider"
 
 [Configuration →](./Configuration)
