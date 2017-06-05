@@ -3,7 +3,7 @@
 1. Basic usage
 1. Filtering and pagination
 1. Fetching and updating relationships
-1. Controller events
+1. Controller hooks
 1. [Error handling and responses](https://github.com/huntie/laravel-simple-jsonapi/wiki/Error-handling-and-responses)
 1. Resource options
 1. Model serializers
